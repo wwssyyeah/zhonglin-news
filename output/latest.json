@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
   "weekday": "周一",
-  "weather": "晴 8~21℃",
-  "weather_code": 0,
+  "weather": "多云 9~22℃",
+  "weather_code": 2,
   "news": [
     {
       "title": "财政部第二次续发行2026年记账式附息（二十期）国债",
@@ -82,6 +82,6 @@
     }
   ],
   "font_size": 29,
-  "generated_at": "2026-11-30T14:46:43",
+  "generated_at": "2026-11-30T21:05:24",
   "image": "output/2026-11-30.png"
 }
