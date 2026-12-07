@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
-  "weekday": "周日",
-  "weather": "雷雨 12~20℃",
-  "weather_code": 95,
+  "date": "2026-12-07",
+  "weekday": "周一",
+  "weather": "阵雨 10~19℃",
+  "weather_code": 81,
   "news": [
     {
       "title": "蓝佛安会见世界银行行长彭安杰",
@@ -82,6 +82,6 @@
     }
   ],
   "font_size": 29,
-  "generated_at": "2026-12-06T19:45:00",
-  "image": "output/2026-12-06.png"
+  "generated_at": "2026-12-07T07:57:45",
+  "image": "output/2026-12-07.png"
 }
