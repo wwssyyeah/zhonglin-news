@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "weekday": "周四",
-  "weather": "阴 1~6℃",
-  "weather_code": 3,
+  "weather": "中雨 2~8℃",
+  "weather_code": 63,
   "news": [
     {
       "title": "财政部印发《政府会计准则制度解释第8号》",
@@ -82,6 +82,6 @@
     }
   ],
   "font_size": 29,
-  "generated_at": "2026-12-17T14:58:52",
+  "generated_at": "2026-12-17T17:30:07",
   "image": "output/2026-12-17.png"
 }
