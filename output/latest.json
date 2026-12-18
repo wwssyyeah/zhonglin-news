@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "weekday": "周五",
-  "weather": "中雨 2~8℃",
-  "weather_code": 63,
+  "weather": "中雨 2~6℃",
+  "weather_code": 55,
   "news": [
     {
       "title": "蓝佛安会见新开发银行行长罗塞芙",
@@ -82,6 +82,6 @@
     }
   ],
   "font_size": 29,
-  "generated_at": "2026-12-18T14:50:42",
+  "generated_at": "2026-12-18T17:14:02",
   "image": "output/2026-12-18.png"
 }
