@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
-  "weekday": "周三",
-  "weather": "小雨 4~9℃",
+  "date": "2026-12-24",
+  "weekday": "周四",
+  "weather": "小雨 6~8℃",
   "weather_code": 53,
   "news": [
     {
@@ -82,6 +82,6 @@
     }
   ],
   "font_size": 29,
-  "generated_at": "2026-12-23T18:31:21",
-  "image": "output/2026-12-23.png"
+  "generated_at": "2026-12-24T05:57:05",
+  "image": "output/2026-12-24.png"
 }
