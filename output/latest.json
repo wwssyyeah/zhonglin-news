@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
   "weekday": "周日",
-  "weather": "晴 -3~4℃",
-  "weather_code": 0,
+  "weather": "多云 0~10℃",
+  "weather_code": 2,
   "news": [
     {
       "title": "全国财政工作会议在北京召开",
@@ -82,6 +82,6 @@
     }
   ],
   "font_size": 29,
-  "generated_at": "2026-12-27T15:13:57",
+  "generated_at": "2026-12-27T17:41:13",
   "image": "output/2026-12-27.png"
 }
